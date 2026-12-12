@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/hero.jpg" alt="Five Instagram carousel slides: How the internet sees AI agents, then Grok Bot, Claude Duet, ChatGPT Dot and Muse, each a line-art caricature with a one-line punchline" width="100%">
+<img src="assets/examples/ai-agents/en/04.jpg" alt="Grok Bot slide: a tired manager facing a crowd of little robot staff. Caption: Congrats, you now manage a whole company." width="49%">
+<img src="assets/examples/ai-agents/en/06.jpg" alt="Muse slide: a furry mascot holding someone's photos, wallet and keys. Caption: Free and adorable. It just needs your whole life." width="49%">
 
 ### Turn any topic into a "how the internet sees it" Instagram carousel.
 
@@ -43,15 +44,13 @@ You get back a folder of JPGs, one per slide, in posting order.
 
 ## 🎬 Demo
 
-> Topic: *AI agents, including Grok Bot, Claude Duet, ChatGPT Dot and Muse*. Style: clean line. Languages: English and Traditional Chinese.
+> Topic: *AI agents: ChatGPT Dot, Claude Duet, Grok Bot, Gemini Spark and Muse*. Style: clean line. One drawing, two languages.
 
-| English | 繁體中文 |
-|---|---|
-| <img src="assets/examples/en/02.jpg" alt="Grok Bot slide" width="100%"> | <img src="assets/examples/zh-TW/02.jpg" alt="Grok Bot 投影片" width="100%"> |
-| <img src="assets/examples/en/03.jpg" alt="Claude Duet slide" width="100%"> | <img src="assets/examples/zh-TW/03.jpg" alt="Claude Duet 投影片" width="100%"> |
-| <img src="assets/examples/en/04.jpg" alt="ChatGPT Dot slide" width="100%"> | <img src="assets/examples/zh-TW/04.jpg" alt="ChatGPT Dot 投影片" width="100%"> |
+| Grok Bot | Muse |
+|:---:|:---:|
+| <img src="assets/examples/ai-agents/zh-TW/04.jpg" alt="Grok Bot 投影片" width="100%"> | <img src="assets/examples/ai-agents/zh-TW/06.jpg" alt="Muse 投影片" width="100%"> |
 
-The full sets are in [`assets/examples/`](assets/examples).
+Full six-slide sets: [English](assets/examples/ai-agents/en) · [繁體中文](assets/examples/ai-agents/zh-TW).
 
 ## 🧭 How it works
 
